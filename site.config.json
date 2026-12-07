@@ -2,33 +2,47 @@
   "schemaVersion": 3,
   "id": "my-home",
   "presentation": {
-    "name": "Hiên Nhà của bạn",
-    "tagline": "Một góc nhỏ để viết và lưu giữ.",
+    "name": "Nhà Tui — Pilot Static Only",
+    "tagline": "Website mẫu để kiểm chứng thiết lập và bảo trì.",
     "locale": "vi",
     "profile": {
-      "name": "Người viết",
-      "bio": "Chào mừng bạn đến hiên nhà.",
-      "initials": "HN",
+      "name": "Người viết mẫu",
+      "bio": "Đây là website thử nghiệm Nhà Tui với nội dung mẫu, không chứa dữ liệu gia đình riêng tư.",
+      "initials": "NT",
       "avatar": null
     },
     "theme": {
       "schemaVersion": 1,
       "palette": {
-        "background": "#faf7f0",
-        "foreground": "#29251f",
-        "accent": "#765433",
+        "background": "#f1f5ef",
+        "foreground": "#193b2d",
+        "accent": "#326343",
         "surface": "#ffffff"
       },
-      "font": "serif",
-      "layout": "journal"
+      "font": "sans",
+      "layout": "cards"
     },
-    "modules": ["home", "profile", "posts"],
-    "banner": { "schemaVersion": 1, "layout": "plain", "image": null },
+    "modules": [
+      "home",
+      "profile",
+      "posts"
+    ],
+    "banner": {
+      "schemaVersion": 1,
+      "layout": "centered",
+      "image": null
+    },
     "menu": {
       "schemaVersion": 1,
       "items": [
-        { "module": "home", "label": "Trang chủ" },
-        { "module": "profile", "label": "Về tôi" }
+        {
+          "module": "home",
+          "label": "Trang chủ"
+        },
+        {
+          "module": "profile",
+          "label": "Về tôi"
+        }
       ]
     }
   }
